@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern 3D File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <h1>Upload Your Files</h1>
+    <p class="subtitle">Drag & drop or click to upload. Smooth 3D animations included.</p>
+
+    <!-- Upload Card -->
+    <div id="upload-card" class="upload-card">
+        
+        <!-- Drop Zone -->
+        <div id="drop-zone" class="drop-zone">
+            <div class="icon">📁</div>
+            <p>Drag & Drop your files</p>
+            <span class="or">OR</span>
+            <button id="browse-btn" class="browse-btn">Browse Files</button>
+            <input type="file" id="file-input" hidden>
+        </div>
+
+        <!-- File Preview Section -->
+        <div id="file-preview" class="file-preview hidden">
+            <img id="preview-img" class="hidden" alt="Preview">
+
+            <div class="file-details">
+                <p id="file-name"></p>
+                <p id="file-size"></p>
+            </div>
+
+            <div class="buttons">
+                <button id="upload-btn" class="action upload">Upload</button>
+                <button id="delete-btn" class="action delete">Delete</button>
+            </div>
+
+            <!-- Progress Bar -->
+            <div id="progress-box" class="progress-box hidden">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

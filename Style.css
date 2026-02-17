@@ -1,0 +1,174 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg, #0d0d0f, #1f1f24);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Layout Container */
+.wrapper {
+    max-width: 550px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Title & subtitle */
+.wrapper h1 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+/* Main Upload Card */
+.upload-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.upload-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Drop Zone */
+.drop-zone {
+    border: 2px dashed #888;
+    border-radius: 15px;
+    padding: 35px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.drop-zone .icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.drop-zone:hover {
+    border-color: #2acbff;
+    box-shadow: 0 0 15px #2acbff;
+    transform: scale(1.02);
+}
+
+/* When file is dragged over */
+.drop-zone.drag-active {
+    border-color: #00eaff;
+    box-shadow: 0 0 25px #00eaff;
+    transform: perspective(600px) rotateX(5deg) scale(1.03);
+}
+
+/* "Browse" button */
+.browse-btn {
+    margin-top: 10px;
+    padding: 12px 25px;
+    background: #2acbff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+}
+
+.browse-btn:active {
+    transform: scale(0.95);
+}
+
+.or {
+    display: block;
+    margin: 10px 0;
+    color: #bbb;
+}
+
+/* File Preview Section */
+.file-preview {
+    margin-top: 20px;
+    animation: fadeIn 0.35s ease;
+}
+
+.file-preview.hidden {
+    display: none;
+}
+
+/* Preview Image */
+#preview-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border: 2px solid #333;
+}
+
+/* File name & size */
+.file-details {
+    margin-bottom: 12px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Action buttons */
+.action {
+    padding: 10px 22px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Upload button */
+.upload {
+    background: #15e680;
+    color: #000;
+}
+
+.upload:active {
+    transform: scale(0.95);
+}
+
+/* Delete button */
+.delete {
+    background: #ff4242;
+    color: #fff;
+}
+
+.delete:active {
+    transform: scale(0.95);
+}
+
+/* Progress bar container */
+.progress-box {
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+    margin-top: 15px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #29e3ff, #006aff);
+    transition: width 0.15s linear;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
